@@ -1,7 +1,8 @@
 /**
  * Fotografa o catálogo de uma loja rodando (produtos, categorias, aparência e fotos) para a demonstração estática.
  * Uso: MEDUSA_BACKEND_URL=http://localhost:9000 CHAVE=pk_... LOJA=http://localhost:8000 node demo/capturar.mjs
- * A chave só é usada na leitura e não vai para os arquivos.
+ * Com ADMIN_EMAIL e ADMIN_SENHA, captura também o painel (produtos, estoque, aparência; nunca clientes, pedidos ou usuários).
+ * Chave, e-mail e senha só são usados na leitura e não vão para os arquivos.
  */
 import { mkdir, readdir, rm, writeFile } from "node:fs/promises"
 import path from "node:path"
@@ -51,12 +52,50 @@ const dados = {
   appearance,
 }
 
+/** Painel: só cadastro da loja. Pedidos e clientes da demonstração são inventados em dados/pedidos.ts. */
+async function lerPainel() {
+  const { token } = await (await fetch(`${API}/auth/user/emailpass`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: process.env.ADMIN_EMAIL, password: process.env.ADMIN_SENHA }) })).json()
+  if (!token) throw new Error("Não entrou no painel: confira ADMIN_EMAIL e ADMIN_SENHA.")
+  const ler = async (rota) => {
+    const r = await fetch(API + rota, { headers: { authorization: `Bearer ${token}` } })
+    if (!r.ok) throw new Error(`${rota}: ${r.status} ${await r.text()}`)
+    return r.json()
+  }
+  const { products } = await ler("/admin/products?limit=200&fields=*categories,*shipping_profile,*sales_channels,*variants,*variants.prices,*variants.options,*variants.images")
+  for (const p of products) {
+    const { variants } = await ler(`/admin/products/${p.id}/variants?limit=100&fields=id,inventory_quantity,*inventory_items.inventory.location_levels`)
+    p.variants = p.variants.map((v) => ({ ...v, ...variants.find((x) => x.id === v.id) }))
+  }
+  const [plist] = (await ler("/admin/price-lists?limit=1")).price_lists
+  const ap = await ler("/admin/storefront/appearance")
+  return {
+    products,
+    inventory_items: (await ler("/admin/inventory-items?limit=500")).inventory_items,
+    product_categories: (await ler("/admin/product-categories?limit=200&fields=*category_children,*parent_category")).product_categories,
+    collections: (await ler("/admin/collections?limit=100&fields=%2Bproducts.id")).collections,
+    stores: (await ler("/admin/stores")).stores,
+    regions: (await ler("/admin/regions?fields=*payment_providers,*countries")).regions,
+    sales_channels: (await ler("/admin/sales-channels")).sales_channels,
+    stock_locations: (await ler("/admin/stock-locations")).stock_locations,
+    shipping_profiles: (await ler("/admin/shipping-profiles")).shipping_profiles,
+    price_lists: plist ? [plist] : [],
+    price_list_prices: plist ? (await ler(`/admin/price-lists/${plist.id}/prices?limit=100`)).prices : [],
+    currencies: (await ler("/admin/currencies?code[0]=brl")).currencies,
+    price_preferences: (await ler("/admin/price-preferences?attribute=currency_code&value[0]=brl")).price_preferences,
+    appearance: { ...ap, history: [], has_unpublished_changes: false, draft: ap.published },
+  }
+}
+const painel = process.env.ADMIN_EMAIL ? await lerPainel() : null
+const limpo = (k, v) => (/^raw_|^deleted_at$/.test(k) || /_by$/.test(k) ? undefined : v)
+
 // Cada foto vira um arquivo local com a largura no nome (o carregador de imagens usa esse número)
 const pasta = path.join(aqui, "fotos")
 await mkdir(pasta, { recursive: true })
 for (const f of await readdir(pasta)) await rm(path.join(pasta, f))
 let texto = JSON.stringify(dados)
-const urls = [...new Set(texto.match(/https?:\/\/[^"\\]+\.(?:webp|jpe?g|png|avif)/g) ?? [])]
+let textoPainel = JSON.stringify(painel, limpo)
+const FOTO = /https?:\/\/[^"\\]+\.(?:webp|jpe?g|png|avif)/g
+const urls = [...new Set([...(texto.match(FOTO) ?? []), ...(textoPainel.match(FOTO) ?? [])])]
 for (const [i, url] of urls.entries()) {
   const buf = Buffer.from(await (await fetch(url)).arrayBuffer())
   const { width } = await sharp(buf).metadata()
@@ -64,10 +103,13 @@ for (const [i, url] of urls.entries()) {
   // Já em webp entra como está; o resto é convertido
   await writeFile(path.join(pasta, nome), /\.webp$/.test(url) ? buf : await sharp(buf).webp({ quality: 88 }).toBuffer())
   texto = texto.replaceAll(`"${url}"`, `"/fotos/${nome}"`)
+  textoPainel = textoPainel.replaceAll(`"${url}"`, `"/fotos/${nome}"`)
 }
-if (/localhost|127\.0\.0\.1/.test(texto)) throw new Error("Sobrou endereço local nos dados.")
+if (/localhost|127\.0\.0\.1|@/.test(texto + textoPainel)) throw new Error("Sobrou endereço local ou e-mail nos dados.")
 await mkdir(path.join(aqui, "dados"), { recursive: true })
 await writeFile(path.join(aqui, "dados", "loja.json"), JSON.stringify(JSON.parse(texto), null, 1) + "\n")
+
+if (painel) await writeFile(path.join(aqui, "dados", "painel.json"), textoPainel + "\n")
 
 const icones = path.join(aqui, "public", "icones")
 await mkdir(icones, { recursive: true })

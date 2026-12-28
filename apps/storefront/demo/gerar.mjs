@@ -3,12 +3,14 @@
  * Copia a loja para .demo/, troca o que depende de servidor pelo que está em demo/src e exporta com o Next.
  * Uso: npm run demo -w apps/storefront            (BASE_PATH= para servir na raiz; padrão /Orvalia)
  */
-import { execFileSync } from "node:child_process"
+import { execFile } from "node:child_process"
 import { cp, mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promises"
 import path from "node:path"
+import { promisify } from "node:util"
 import { fileURLToPath } from "node:url"
 import sharp from "sharp"
 import { deviceSizes, imageSizes } from "./larguras.ts"
+import { gerarPainel, ligar404 } from "./painel/gerar.mjs"
 
 const demo = path.dirname(fileURLToPath(import.meta.url))
 const loja = path.dirname(demo)
@@ -18,9 +20,9 @@ const url = process.env.SITE_URL ?? `https://decristony.github.io${base}`
 
 /** Só fazem sentido com o servidor da loja. */
 const FORA = [
-  "app/api", "app/icon.tsx", "app/robots.ts", "app/sitemap.ts", "app/conta/entrar", "app/conta/cadastro", "app/pedido/confirmado",
-  "components/account", "components/checkout", "components/cart/coupon-form.tsx", "components/cart/summary.tsx", "components/cep-input.tsx",
-  "components/order-lookup.tsx", "components/order-view.tsx", "lib/medusa/checkout.ts", "lib/medusa/customer.ts", "lib/medusa/cookies.ts", "lib/cart-lines.ts", "lib/cep.ts",
+  "app/api", "app/icon.tsx", "app/robots.ts", "app/sitemap.ts", "app/conta/cadastro", "app/pedido/confirmado",
+  "components/checkout", "components/cart/coupon-form.tsx", "components/cart/summary.tsx",
+  "lib/medusa/checkout.ts", "lib/medusa/customer.ts", "lib/medusa/cookies.ts", "lib/cart-lines.ts", "lib/cep.ts",
 ]
 
 await rm(obra, { recursive: true, force: true })
@@ -63,10 +65,24 @@ tsconfig.exclude = ["node_modules"]
 await writeFile(path.join(obra, "tsconfig.json"), JSON.stringify(tsconfig, null, 2))
 await writeFile(path.join(obra, "package.json"), JSON.stringify({ name: "orvalia-demo", private: true }))
 
+// Entrada da demonstração: usuário e senha genéricos, sem cadastro
+await troca("components/account/forms.tsx", [
+  ['E-mail<input name="email" type="email" autoComplete="email" required defaultValue={state?.fields?.email}', 'Usuário<input name="email" autoComplete="off" autoCapitalize="none" required defaultValue={state?.fields?.email}'],
+  ['autoComplete="current-password"', 'autoComplete="off"'],
+  ['Ainda não tem conta? <Link href="/conta/cadastro" className="sf-link">Criar conta</Link>', 'Demonstração: entre com o usuário <strong>user</strong> e a senha <strong>user</strong>.'],
+])
+{
+  // O cadastro fica só na loja completa
+  const f = path.join(obra, "src", "components/account/forms.tsx"), s = await readFile(f, "utf8")
+  const de = s.indexOf("export function RegisterForm"), ate = s.indexOf("export function ProfileForm")
+  if (de < 0 || ate < de) throw new Error("components/account/forms.tsx mudou: cadastro não encontrado")
+  await writeFile(f, (s.slice(0, de) + s.slice(ate)).replace("login, register, updateProfile", "login, updateProfile").replace('import Link from "next/link"\n', ""))
+}
+
 // O que a sacola precisa saber de cada variação
 const { products, appearance } = JSON.parse(await readFile(path.join(demo, "dados", "loja.json"), "utf8"))
 await writeFile(path.join(obra, "dados", "variacoes.json"), JSON.stringify(products.flatMap((p) => p.variants.map((v) => ({
-  id: v.id, title: p.title, variant: v.title, handle: p.handle, thumbnail: p.thumbnail, unit: v.calculated_price.calculated_amount,
+  id: v.id, sku: v.sku, productId: p.id, title: p.title, variant: v.title, handle: p.handle, thumbnail: p.thumbnail, unit: v.calculated_price.calculated_amount,
   stock: !v.manage_inventory || v.allow_backorder ? 99 : Math.max(0, v.inventory_quantity ?? 0),
 })))))
 await writeFile(path.join(obra, "public", ".nojekyll"), "")
@@ -86,10 +102,13 @@ await Promise.all((await readdir(path.join(demo, "fotos"))).map(async (nome) => 
 }))
 
 const next = path.join(path.dirname(fileURLToPath(import.meta.resolve("next/package.json"))), "dist", "bin", "next")
-execFileSync(process.execPath, [next, "build"], {
-  cwd: obra, stdio: "inherit",
+// Loja e painel são compilados ao mesmo tempo
+const painel = gerarPainel({ base, obra })
+painel.catch(() => {})
+await promisify(execFile)(process.execPath, [next, "build"], {
+  cwd: obra, maxBuffer: 1e8,
   env: { ...process.env, NODE_ENV: "production", NEXT_TELEMETRY_DISABLED: "1", NEXT_PUBLIC_BASE_PATH: base, NEXT_PUBLIC_BASE_URL: url, STORE_THEME: "orvalia" },
-})
+}).catch((e) => { throw new Error(`${e.stdout}\n${e.stderr}`) })
 // No Windows, o Next 16.5 grava "__next.busca.__PAGE__.txt" como pastas ("__next.busca/__PAGE__.txt"); o navegador pede com pontos
 async function achata(pasta) {
   for (const e of await readdir(pasta, { withFileTypes: true })) {
@@ -106,4 +125,6 @@ await achata(path.join(obra, "out"))
 
 await rm(path.join(demo, "site"), { recursive: true, force: true })
 await cp(path.join(obra, "out"), path.join(demo, "site"), { recursive: true })
+await cp(await painel, path.join(demo, "site", "admin"), { recursive: true })
+await ligar404(path.join(demo, "site"), base)
 console.log(`Pronto: demo/site (endereço ${url}/)`)

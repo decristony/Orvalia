@@ -8,25 +8,45 @@ Loja virtual de semijoias, com cara de aplicativo no celular, feita pela [Orvion
 
 > A Orvália é uma marca fictícia, criada para demonstração. Nada é vendido.
 
-## O que dá para testar no link
+## Acessos de demonstração
 
-A página do link é uma versão estática, no GitHub Pages. Ela não tem servidor, então:
+| Área | Link | Usuário | Senha |
+|---|---|---|---|
+| Loja | [decristony.github.io/Orvalia](https://decristony.github.io/Orvalia/) | não precisa | não precisa |
+| Área do cliente | [decristony.github.io/Orvalia/conta](https://decristony.github.io/Orvalia/conta/) | `user` | `user` |
+| Painel do administrador | [decristony.github.io/Orvalia/admin](https://decristony.github.io/Orvalia/admin/) | `admin` | `admin` |
+
+Estes acessos só existem na demonstração. Clientes e pedidos são inventados.
+
+### Área do cliente
+
+[![Conta do cliente com a lista de pedidos e, no celular, o detalhe de um pedido](docs/area-do-cliente.webp)](https://decristony.github.io/Orvalia/conta/)
+
+Pedidos com situação e rastreio, dados pessoais e endereços. Em [Acompanhar pedido](https://decristony.github.io/Orvalia/pedido/), use o número `1038` e o e-mail `cliente@exemplo.com`.
+
+### Painel do administrador
+
+[![Visão geral do painel com vendas e estoque e, no celular, a edição rápida de preços](docs/painel.webp)](https://decristony.github.io/Orvalia/admin/)
+
+Vendas e estoque baixo, pedidos, produtos, preços rápidos, clientes, relatório em CSV, banners e textos da loja, tudo com a identidade da marca.
+
+## O que funciona no link
+
+O link é uma versão estática, no GitHub Pages, sem servidor. As mudanças ficam só no navegador de quem visita e não passam do painel para a loja.
 
 | Funciona no link | Só na loja completa |
 |---|---|
 | Capa com banners, categorias, coleções e páginas de produto | Compra: endereço, entrega, pagamento e revisão |
-| Escolha de aro e banho, com a foto e o estoque da opção | Conta de cliente e acompanhamento de pedido |
-| Sacola, com quantidade e desfazer | Cupom de desconto |
-| Favoritos, busca, filtros e ordenação | Painel para cadastrar produtos, preços e banners |
-
-A sacola e os favoritos ficam só no navegador de quem visita. Nenhum dado pessoal é pedido.
+| Aro e banho com foto e estoque, sacola, favoritos, busca e filtros | Criar conta, recuperar senha e cupom de desconto |
+| Conta do cliente: pedidos, dados e endereços | Busca do endereço pelo CEP |
+| Painel: ver todas as telas, mudar preços, editar dados e situação do produto, capturar pagamento, baixar o relatório de vendas | Painel: criar e importar produtos, enviar imagens, despachar pedidos e gerenciar usuários |
 
 ## O que tem no projeto
 
 - **Loja** (`apps/storefront`): Next.js 16, React 19 e Tailwind CSS 4. O visual da marca está em `src/themes/orvalia` e `src/components/boutique`.
 - **Painel e API** (`apps/backend`): Medusa 2.23.2, com a marca da loja no painel, edição rápida de preços, importação de produtos e edição de banners e textos.
 - **Marca** (`clients/orvalia`): cores, textos, logotipo e créditos das fotos.
-- **Demonstração** (`apps/storefront/demo`): dados, fotos e o gerador da versão estática.
+- **Demonstração** (`apps/storefront/demo`): dados, fotos, o painel sem servidor (`painel`) e o gerador da versão estática.
 
 O projeto traz também os temas Aurora, Terra e Geada, da mesma base.
 
