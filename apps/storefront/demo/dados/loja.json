@@ -1,0 +1,2506 @@
+{
+ "regions": [
+  {
+   "id": "reg_01MAYMTJEKC61B2JJ2ZJEW663F",
+   "name": "Brasil",
+   "currency_code": "brl",
+   "countries": [
+    {
+     "iso_2": "br"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod_01MAYNKQWH0PNS791DE9RJQ40S",
+   "handle": "brinco-nascente",
+   "title": "Brinco Nascente",
+   "subtitle": null,
+   "description": "Uma gota lisa que se abre e mostra as pedras por dentro.\n\nFaz par com o Colar Gota.",
+   "thumbnail": "/fotos/01_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "images": [
+    {
+     "id": "img_01MAYV526YRX0PSE29FZJGRQ6T",
+     "url": "/fotos/01_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV526YAEQ8T1SQT0Q90TKX",
+     "url": "/fotos/02_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJZE0NEPJJX7A6XK24",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+     "name": "Brincos",
+     "handle": "brincos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3SB2M7T54N1N1SD3C3",
+     "title": "Ouro amarelo",
+     "sku": "BRN-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 11,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJZE0NEPJJX7A6XK24",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1200.webp"
+      },
+      {
+       "url": "/fotos/02_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 239,
+      "original_amount": 239,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWH2B8ZT7XVEDBZYCDC",
+   "handle": "argola-fio",
+   "title": "Argola Fio",
+   "subtitle": null,
+   "description": "Argola lisa e fina, para usar todo dia.\n\nPesa pouco. Dá para esquecer que está na orelha.",
+   "thumbnail": "/fotos/03_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV52KPDVAQV40E2JJ1M158",
+     "url": "/fotos/03_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV52KPFFV3SM8NP5KWNKBT",
+     "url": "/fotos/04_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJE3S4GN959KNB8GC0",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+     "name": "Brincos",
+     "handle": "brincos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3RKKETW1DJ320YPCST",
+     "title": "Ouro amarelo",
+     "sku": "ARG-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 22,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJE3S4GN959KNB8GC0",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_1200.webp"
+      },
+      {
+       "url": "/fotos/04_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 149,
+      "original_amount": 149,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWH4QESVK1WNZB77FJ9",
+   "handle": "brinco-chuva",
+   "title": "Brinco Chuva",
+   "subtitle": null,
+   "description": "Duas pedras claras e uma gota fumê na ponta.\n\nMovimenta com a cabeça e aparece mesmo com o cabelo solto.",
+   "thumbnail": "/fotos/05_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "images": [
+    {
+     "id": "img_01MAYV51VD6K9JC30YXN5T90D7",
+     "url": "/fotos/05_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV51VDQRJWDPM2Y89C1R8H",
+     "url": "/fotos/06_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJ9FZ7E48JVBC77ESM",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro rosé"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+     "name": "Brincos",
+     "handle": "brincos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3STYJKCF23YXB2CV6M",
+     "title": "Ouro rosé",
+     "sku": "BRC-R",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 14,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ9FZ7E48JVBC77ESM",
+       "value": "Ouro rosé"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/05_1200.webp"
+      },
+      {
+       "url": "/fotos/06_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 219,
+      "original_amount": 289,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWH6RDDVHY860XTXSF3",
+   "handle": "colar-barra",
+   "title": "Colar Barra",
+   "subtitle": null,
+   "description": "Barra vertical cravejada em corrente de elos achatados.\n\nCorrente de 50 cm.",
+   "thumbnail": "/fotos/07_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV52ZVYRXP6VVMJD608Q3S",
+     "url": "/fotos/07_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV52ZVXXDX22KMMT5GHD6C",
+     "url": "/fotos/08_1200.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MAYV52ZVBAVJWX4Z9TAPJFGN",
+     "url": "/fotos/09_1200.webp",
+     "rank": 2
+    },
+    {
+     "id": "img_01MAYV52ZWC0MC0GFJS849TKGV",
+     "url": "/fotos/10_1200.webp",
+     "rank": 3
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJ294YQZ94BEK8F6YY",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      },
+      {
+       "value": "Ouro rosé"
+      },
+      {
+       "value": "Ródio"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQJ97R3252QQBE19NBD5",
+     "name": "Colares",
+     "handle": "colares"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3R1WQ2YEXF9ZK1QAJK",
+     "title": "Ródio",
+     "sku": "COB-D",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ294YQZ94BEK8F6YY",
+       "value": "Ródio"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 249,
+      "original_amount": 249,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3RK167S3QZFSP0B9VK",
+     "title": "Ouro amarelo",
+     "sku": "COB-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ294YQZ94BEK8F6YY",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/09_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 249,
+      "original_amount": 249,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3Q2T7XHXK32DX0ZFBV",
+     "title": "Ouro rosé",
+     "sku": "COB-R",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ294YQZ94BEK8F6YY",
+       "value": "Ouro rosé"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1200.webp"
+      },
+      {
+       "url": "/fotos/08_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 249,
+      "original_amount": 249,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHC5Q3FBJTKTNS1P63",
+   "handle": "anel-sereno",
+   "title": "Anel Sereno",
+   "subtitle": null,
+   "description": "Solitário oval com o aro coberto de zircônias.\n\nBaixo e leve, não enrosca na roupa.",
+   "thumbnail": "/fotos/11_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "images": [
+    {
+     "id": "img_01MAYV51MPERPNAAYAC4Y98377",
+     "url": "/fotos/11_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV51MPY9GYT3GZQ70N4WPR",
+     "url": "/fotos/12_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJCKNGJZH8GHQS4Y23",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro rosé"
+      }
+     ]
+    },
+    {
+     "id": "opt_01MAYNKQWJNT3XCDR48QQTPCDQ",
+     "title": "Aro",
+     "values": [
+      {
+       "value": "14"
+      },
+      {
+       "value": "16"
+      },
+      {
+       "value": "18"
+      },
+      {
+       "value": "20"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQFKS7DSDCV2NFCAXNKJ",
+     "name": "Anéis",
+     "handle": "aneis"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3SZ89CECZ22KQET4N4",
+     "title": "Ouro rosé / 14",
+     "sku": "ANS-R14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJCKNGJZH8GHQS4Y23",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJNT3XCDR48QQTPCDQ",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/11_1200.webp"
+      },
+      {
+       "url": "/fotos/12_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 349,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3TVZEDRK3GR4CVBQBH",
+     "title": "Ouro rosé / 16",
+     "sku": "ANS-R16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJCKNGJZH8GHQS4Y23",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJNT3XCDR48QQTPCDQ",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/11_1200.webp"
+      },
+      {
+       "url": "/fotos/12_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 349,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3TKA9MW689H3CK0V7J",
+     "title": "Ouro rosé / 18",
+     "sku": "ANS-R18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJCKNGJZH8GHQS4Y23",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJNT3XCDR48QQTPCDQ",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/11_1200.webp"
+      },
+      {
+       "url": "/fotos/12_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 349,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3TV9CV88F216DFQY56",
+     "title": "Ouro rosé / 20",
+     "sku": "ANS-R20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJCKNGJZH8GHQS4Y23",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJNT3XCDR48QQTPCDQ",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/11_1200.webp"
+      },
+      {
+       "url": "/fotos/12_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 349,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHH6T09BGVD558G5RY",
+   "handle": "brinco-camafeu",
+   "title": "Brinco Camafeu",
+   "subtitle": null,
+   "description": "Pérola oval de concha com moldura torcida.\n\nFica rente à orelha e tem fecho de pressão.",
+   "thumbnail": "/fotos/13_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "images": [
+    {
+     "id": "img_01MAYV52EB31RGSMHBSX4NY07V",
+     "url": "/fotos/13_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV52EBCW04F2TQW3WXNJ0N",
+     "url": "/fotos/14_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJ7HEEDPX1CE5FTVAK",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+     "name": "Brincos",
+     "handle": "brincos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3R9535WDK8A61BMJXD",
+     "title": "Ouro amarelo",
+     "sku": "BRP-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ7HEEDPX1CE5FTVAK",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/13_1200.webp"
+      },
+      {
+       "url": "/fotos/14_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 189,
+      "original_amount": 189,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHHKWKGBP10E59K16R",
+   "handle": "bracelete-no",
+   "title": "Bracelete Nó",
+   "subtitle": null,
+   "description": "Um fio só, fechado com um nó.\n\nEntra pela lateral do pulso e não precisa de fecho.",
+   "thumbnail": "/fotos/15_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV53YF1B1J8AZT5NB50G15",
+     "url": "/fotos/15_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV53YGJE2E7J8YYTXB5NQP",
+     "url": "/fotos/16_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJDMQT0ZX0N4RHMJGC",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQKA7WJPEHXD3EWAH6RB",
+     "name": "Pulseiras",
+     "handle": "pulseiras"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3QA3PJ8S18SMGC34TP",
+     "title": "Ouro amarelo",
+     "sku": "PUN-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 12,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJDMQT0ZX0N4RHMJGC",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/15_1200.webp"
+      },
+      {
+       "url": "/fotos/16_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 199,
+      "original_amount": 199,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHJDAGNGSER9ZF94QX",
+   "handle": "colar-gota",
+   "title": "Colar Gota",
+   "subtitle": null,
+   "description": "O pingente que deu origem à marca: uma gota de metal polido com pedras no centro.\n\nCorrente de 45 cm, com 5 cm de regulagem.",
+   "thumbnail": "/fotos/17_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "images": [
+    {
+     "id": "img_01MAYV52SGZQ50GDYQKQMXW6Y9",
+     "url": "/fotos/17_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV52SG3ATJJ2D94YQC39FM",
+     "url": "/fotos/18_1200.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MAYV52SGVBEC048AQTR8QXMF",
+     "url": "/fotos/19_1200.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJY0PM2MS6W6Q4YR2V",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQJ97R3252QQBE19NBD5",
+     "name": "Colares",
+     "handle": "colares"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3R2N635MMP22RQF81A",
+     "title": "Ouro amarelo",
+     "sku": "COG-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJY0PM2MS6W6Q4YR2V",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/17_1200.webp"
+      },
+      {
+       "url": "/fotos/18_1200.webp"
+      },
+      {
+       "url": "/fotos/19_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329,
+      "original_amount": 329,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHJQKD9EVZAZN7G0NG",
+   "handle": "colar-duo",
+   "title": "Colar Duo",
+   "subtitle": null,
+   "description": "Duas pedras retangulares lado a lado, em corrente bem fina.\n\nCorrente de 42 cm, com 5 cm de regulagem.",
+   "thumbnail": "/fotos/20_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "images": [
+    {
+     "id": "img_01MAYV53K7QXT223TRVVMHGZ3F",
+     "url": "/fotos/20_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV53K7TJNX9WNPXCWY5NDD",
+     "url": "/fotos/21_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJJ5C025J512RGTJ6T",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ródio"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQJ97R3252QQBE19NBD5",
+     "name": "Colares",
+     "handle": "colares"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3Q61X60PYHHGSGB82D",
+     "title": "Ródio",
+     "sku": "COD-D",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJJ5C025J512RGTJ6T",
+       "value": "Ródio"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/20_1200.webp"
+      },
+      {
+       "url": "/fotos/21_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 219,
+      "original_amount": 219,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHJXATW4PY8AB4AB6H",
+   "handle": "corrente-corda",
+   "title": "Corrente Corda",
+   "subtitle": null,
+   "description": "Elos torcidos como corda, rente ao pescoço.\n\nUse sozinha ou com uma corrente fina por baixo. Mede 40 cm.",
+   "thumbnail": "/fotos/22_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV53RRV31ETGP69FDPNAVW",
+     "url": "/fotos/22_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV53RR8ZS842M67NAZN6FP",
+     "url": "/fotos/23_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJPETMNHX7TN3XRZ3J",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQJ97R3252QQBE19NBD5",
+     "name": "Colares",
+     "handle": "colares"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3Q7E49KQGX6T8ZS95V",
+     "title": "Ouro amarelo",
+     "sku": "COC-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 10,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJPETMNHX7TN3XRZ3J",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1200.webp"
+      },
+      {
+       "url": "/fotos/23_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 269,
+      "original_amount": 269,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHSJE07APESXSFJEH6",
+   "handle": "bracelete-linha",
+   "title": "Bracelete Linha",
+   "subtitle": null,
+   "description": "Bracelete reto, com blocos lisos e cravejados que se alternam.\n\nAbre com trava lateral.",
+   "thumbnail": "/fotos/24_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.505Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV549EFRKM2TR6XVHFBZR5",
+     "url": "/fotos/24_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV549EDJRJDGJ00FVKP9XY",
+     "url": "/fotos/25_1200.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MAYV549EAQ0KJFWNY59DKXGK",
+     "url": "/fotos/26_1200.webp",
+     "rank": 2
+    },
+    {
+     "id": "img_01MAYV549EMXC59C2P4H9Q88RM",
+     "url": "/fotos/27_1200.webp",
+     "rank": 3
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJYFYTFJR86CEJ0TKN",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      },
+      {
+       "value": "Ouro rosé"
+      },
+      {
+       "value": "Ródio"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQKA7WJPEHXD3EWAH6RB",
+     "name": "Pulseiras",
+     "handle": "pulseiras"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3NFCW3CYEGNB4EBAZK",
+     "title": "Ouro rosé",
+     "sku": "PUL-R",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJYFYTFJR86CEJ0TKN",
+       "value": "Ouro rosé"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/24_1200.webp"
+      },
+      {
+       "url": "/fotos/25_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 339,
+      "original_amount": 339,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3P95NV2EM8JZ6FA9TC",
+     "title": "Ouro amarelo",
+     "sku": "PUL-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJYFYTFJR86CEJ0TKN",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/26_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 339,
+      "original_amount": 339,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3PCE4WMT7Q1XF6T77D",
+     "title": "Ródio",
+     "sku": "PUL-D",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJYFYTFJR86CEJ0TKN",
+       "value": "Ródio"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/27_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 339,
+      "original_amount": 339,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHT1DS9VMC3RTX292H",
+   "handle": "brinco-vitral",
+   "title": "Brinco Vitral",
+   "subtitle": null,
+   "description": "Cristal transparente em cima, cristal rosa embaixo, os dois lapidados em retângulo.\n\nPara o dia em que o brinco é a roupa.",
+   "thumbnail": "/fotos/28_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "images": [
+    {
+     "id": "img_01MAYV52119N4Y2G3QCW9X50F1",
+     "url": "/fotos/28_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV5212VW73XBFCR438P90G",
+     "url": "/fotos/29_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJHC8BSNKWNVJBG4MS",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+     "name": "Brincos",
+     "handle": "brincos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3SZMWH873QPVDCEKGF",
+     "title": "Ouro amarelo",
+     "sku": "BRV-O",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 9,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJHC8BSNKWNVJBG4MS",
+       "value": "Ouro amarelo"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1200.webp"
+      },
+      {
+       "url": "/fotos/29_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 259,
+      "original_amount": 259,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWHV88PWV08K1VXA0F0",
+   "handle": "pulseira-infinito",
+   "title": "Pulseira Infinito",
+   "subtitle": null,
+   "description": "Laços cravejados que se repetem em volta do pulso inteiro.\n\nTem fecho com trava dupla.",
+   "thumbnail": "/fotos/30_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "images": [
+    {
+     "id": "img_01MAYV543SHBT07CX0PJXFP7GG",
+     "url": "/fotos/30_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV543SE66ZT0XBX88W36BY",
+     "url": "/fotos/31_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJY8Q8PJM5FQWRJB3Y",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro rosé"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQKA7WJPEHXD3EWAH6RB",
+     "name": "Pulseiras",
+     "handle": "pulseiras"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3P0N5MXRXXGBHBMZ2S",
+     "title": "Ouro rosé",
+     "sku": "PUI-R",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJY8Q8PJM5FQWRJB3Y",
+       "value": "Ouro rosé"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/30_1200.webp"
+      },
+      {
+       "url": "/fotos/31_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 289,
+      "original_amount": 359,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWJ1TK61JRKNT5730TB",
+   "handle": "anel-orvalho",
+   "title": "Anel Orvalho",
+   "subtitle": null,
+   "description": "Cristal rosa em corte retangular, cercado de zircônias.\n\nA pedra fica alta no dedo e pega luz de qualquer lado. Sozinho já resolve a mão inteira.",
+   "thumbnail": "/fotos/32_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.507Z",
+   "collection_id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "images": [
+    {
+     "id": "img_01MAYV4ZCKFZNA7222ZH163MY2",
+     "url": "/fotos/32_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV4ZCK5921Z2YFTFPV94SV",
+     "url": "/fotos/33_1200.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MAYV4ZCM7DYK9MEWMT4S1AGV",
+     "url": "/fotos/34_1200.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWK9RKASN5YQB5NV8PW",
+     "title": "Aro",
+     "values": [
+      {
+       "value": "14"
+      },
+      {
+       "value": "16"
+      },
+      {
+       "value": "18"
+      },
+      {
+       "value": "20"
+      }
+     ]
+    },
+    {
+     "id": "opt_01MAYNKQWKD06P5S6Y41E2DBT4",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQFKS7DSDCV2NFCAXNKJ",
+     "name": "Anéis",
+     "handle": "aneis"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR40ZHJ1PN1X925WQ71H",
+     "title": "Ouro amarelo / 14",
+     "sku": "ANO-O14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWKD06P5S6Y41E2DBT4",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWK9RKASN5YQB5NV8PW",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/32_1200.webp"
+      },
+      {
+       "url": "/fotos/33_1200.webp"
+      },
+      {
+       "url": "/fotos/34_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 389,
+      "original_amount": 389,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR40CTYAB8CM8RZ9MD4A",
+     "title": "Ouro amarelo / 16",
+     "sku": "ANO-O16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWKD06P5S6Y41E2DBT4",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWK9RKASN5YQB5NV8PW",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/32_1200.webp"
+      },
+      {
+       "url": "/fotos/33_1200.webp"
+      },
+      {
+       "url": "/fotos/34_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 389,
+      "original_amount": 389,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR41PDRFGXPRGQQG14EH",
+     "title": "Ouro amarelo / 18",
+     "sku": "ANO-O18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWKD06P5S6Y41E2DBT4",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWK9RKASN5YQB5NV8PW",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/32_1200.webp"
+      },
+      {
+       "url": "/fotos/33_1200.webp"
+      },
+      {
+       "url": "/fotos/34_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 389,
+      "original_amount": 389,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR41018TXC9VQ9J8BAKR",
+     "title": "Ouro amarelo / 20",
+     "sku": "ANO-O20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWKD06P5S6Y41E2DBT4",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWK9RKASN5YQB5NV8PW",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/32_1200.webp"
+      },
+      {
+       "url": "/fotos/33_1200.webp"
+      },
+      {
+       "url": "/fotos/34_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 389,
+      "original_amount": 389,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWJ3W33F0D5X2CNZKG4",
+   "handle": "anel-halo",
+   "title": "Anel Halo",
+   "subtitle": null,
+   "description": "Zircônia oval com uma volta de pedras pequenas em torno.\n\nO aro é fino e também leva pedras até a metade.",
+   "thumbnail": "/fotos/35_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.507Z",
+   "collection_id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "images": [
+    {
+     "id": "img_01MAYV4ZM9SSFCQAENGXHK0JRA",
+     "url": "/fotos/35_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV4ZM9AJAYWAJNM4FX7NNA",
+     "url": "/fotos/36_1200.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJ6ZNZ5ANC49BWHVS4",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro rosé"
+      }
+     ]
+    },
+    {
+     "id": "opt_01MAYNKQWJ14HXW4KP0P7HS2YW",
+     "title": "Aro",
+     "values": [
+      {
+       "value": "14"
+      },
+      {
+       "value": "16"
+      },
+      {
+       "value": "18"
+      },
+      {
+       "value": "20"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQFKS7DSDCV2NFCAXNKJ",
+     "name": "Anéis",
+     "handle": "aneis"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3Y703K7RF2BA4RKA1H",
+     "title": "Ouro rosé / 14",
+     "sku": "ANH-R14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ6ZNZ5ANC49BWHVS4",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJ14HXW4KP0P7HS2YW",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/35_1200.webp"
+      },
+      {
+       "url": "/fotos/36_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 319,
+      "original_amount": 319,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3ZPG4VERS6SWNSR9BC",
+     "title": "Ouro rosé / 16",
+     "sku": "ANH-R16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ6ZNZ5ANC49BWHVS4",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJ14HXW4KP0P7HS2YW",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/35_1200.webp"
+      },
+      {
+       "url": "/fotos/36_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 319,
+      "original_amount": 319,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3ZNGQQ24DDESGW3V8J",
+     "title": "Ouro rosé / 18",
+     "sku": "ANH-R18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ6ZNZ5ANC49BWHVS4",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJ14HXW4KP0P7HS2YW",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/35_1200.webp"
+      },
+      {
+       "url": "/fotos/36_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 319,
+      "original_amount": 319,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR401A899QTB51H6VMR8",
+     "title": "Ouro rosé / 20",
+     "sku": "ANH-R20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJ6ZNZ5ANC49BWHVS4",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJ14HXW4KP0P7HS2YW",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/35_1200.webp"
+      },
+      {
+       "url": "/fotos/36_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 319,
+      "original_amount": 319,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYNKQWJDH2KQ24PMB478XDR",
+   "handle": "anel-elo",
+   "title": "Anel Elo",
+   "subtitle": null,
+   "description": "Um cilindro cravejado preso entre duas pontas lisas.\n\nÉ o anel mais gráfico da casa. Combina bem com peças sem pedra.",
+   "thumbnail": "/fotos/37_1200.webp",
+   "material": "Prata 925 com banho",
+   "created_at": "2026-12-28T15:51:53.506Z",
+   "collection_id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "images": [
+    {
+     "id": "img_01MAYV4ZW9BHX0KBZ79X4G985E",
+     "url": "/fotos/37_1200.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MAYV4ZW9RXNJ04A9Z1QBE745",
+     "url": "/fotos/38_1200.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MAYV4ZW9AAVS9V6BYJSYN63V",
+     "url": "/fotos/39_1200.webp",
+     "rank": 2
+    },
+    {
+     "id": "img_01MAYV4ZW9S7T81YGC564T6ZJR",
+     "url": "/fotos/40_1200.webp",
+     "rank": 3
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+     "title": "Banho",
+     "values": [
+      {
+       "value": "Ouro amarelo"
+      },
+      {
+       "value": "Ouro rosé"
+      },
+      {
+       "value": "Ródio"
+      }
+     ]
+    },
+    {
+     "id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+     "title": "Aro",
+     "values": [
+      {
+       "value": "14"
+      },
+      {
+       "value": "16"
+      },
+      {
+       "value": "18"
+      },
+      {
+       "value": "20"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYNKQFKS7DSDCV2NFCAXNKJ",
+     "name": "Anéis",
+     "handle": "aneis"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYNKR3V5W3R3BNAZGC66YD0",
+     "title": "Ouro rosé / 14",
+     "sku": "ANE-R14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1200.webp"
+      },
+      {
+       "url": "/fotos/38_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3V99D8WXKD65HK1HT9",
+     "title": "Ouro rosé / 18",
+     "sku": "ANE-R18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1200.webp"
+      },
+      {
+       "url": "/fotos/38_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3VG3HSRNBGQ66HNCKH",
+     "title": "Ouro rosé / 16",
+     "sku": "ANE-R16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1200.webp"
+      },
+      {
+       "url": "/fotos/38_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3Y7VNVCM0CC1MKSFFY",
+     "title": "Ródio / 18",
+     "sku": "ANE-D18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ródio"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/40_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3YFE3WRQ84B8MPXBRD",
+     "title": "Ródio / 20",
+     "sku": "ANE-D20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ródio"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/40_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3VG8Y214H3YFKBZFVD",
+     "title": "Ouro rosé / 20",
+     "sku": "ANE-R20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro rosé"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1200.webp"
+      },
+      {
+       "url": "/fotos/38_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3W7H6RMA1QPT7ASCHB",
+     "title": "Ouro amarelo / 14",
+     "sku": "ANE-O14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3WFM2D8TJC43FHTGS7",
+     "title": "Ouro amarelo / 18",
+     "sku": "ANE-O18",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "18"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3WTHNDZRYMQDJHJKWX",
+     "title": "Ouro amarelo / 16",
+     "sku": "ANE-O16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3X8G93TRNJNS1H9HJ1",
+     "title": "Ródio / 16",
+     "sku": "ANE-D16",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ródio"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "16"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/40_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3XYNM47A0CCANB9QAM",
+     "title": "Ouro amarelo / 20",
+     "sku": "ANE-O20",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ouro amarelo"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "20"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYNKR3XZ05TVW364AGGJNQG",
+     "title": "Ródio / 14",
+     "sku": "ANE-D14",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MAYNKQWJWR94VKBHAKETQZ3T",
+       "value": "Ródio"
+      },
+      {
+       "option_id": "opt_01MAYNKQWJP3FW64J7RQC9JXPS",
+       "value": "14"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/40_1200.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279,
+      "original_amount": 279,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  }
+ ],
+ "product_categories": [
+  {
+   "id": "pcat_01MAYNKQFKS7DSDCV2NFCAXNKJ",
+   "name": "Anéis",
+   "handle": "aneis",
+   "description": "",
+   "rank": 0,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYNKQHJZWKDVEMH3VMAW9CD",
+   "name": "Brincos",
+   "handle": "brincos",
+   "description": "",
+   "rank": 1,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYNKQJ97R3252QQBE19NBD5",
+   "name": "Colares",
+   "handle": "colares",
+   "description": "",
+   "rank": 2,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYNKQKA7WJPEHXD3EWAH6RB",
+   "name": "Pulseiras",
+   "handle": "pulseiras",
+   "description": "",
+   "rank": 3,
+   "parent_category_id": null
+  }
+ ],
+ "collections": [
+  {
+   "id": "pcol_01MAYNKQP7Q8HY5FMN45Z5GQR6",
+   "title": "Presentes",
+   "handle": "presentes"
+  },
+  {
+   "id": "pcol_01MAYNKQNRQ41SR3PDKKMMWC5M",
+   "title": "Todo dia",
+   "handle": "todo-dia"
+  },
+  {
+   "id": "pcol_01MAYNKQMMZ7GZZ2RX3C5SDXRW",
+   "title": "Orvalho",
+   "handle": "orvalho"
+  }
+ ],
+ "appearance": {
+  "theme": "orvalia",
+  "colors": {
+   "primary": "#cf3560",
+   "accent": "#e85275",
+   "petal": "#f8d0d7",
+   "header_bg": "#fdf6f7",
+   "announcement_bg": "#2a1118"
+  },
+  "on_colors": {
+   "primary": "#ffffff",
+   "accent": "#111111",
+   "petal": "#111111",
+   "header_bg": "#111111",
+   "announcement_bg": "#ffffff"
+  },
+  "banners": {
+   "home-hero": [
+    {
+     "id": "home-hero-capa1",
+     "alt": "Mulher de cabelo preso com o rosto apoiado nas mãos, usando anel e brincos polidos",
+     "link": "/colecao/todo-dia",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/41_2400.webp",
+      "width": 2400,
+      "height": 1350
+     },
+     "title": "Mais que uma joia",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Peças em prata 925 com banho de ouro, para os dias que ficam na memória.",
+     "starts_at": null,
+     "button_label": "Ver coleção",
+     "mobile_image": {
+      "url": "/fotos/42_1080.webp",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    {
+     "id": "home-hero-capa2",
+     "alt": "Par de brincos em gota pousado em seda rosa, com rosas em volta",
+     "link": "/produto/brinco-chuva",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/43_2400.webp",
+      "width": 2400,
+      "height": 1350
+     },
+     "title": "Luz que balança",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Brinco Chuva: duas pedras claras e uma gota fumê na ponta.",
+     "starts_at": null,
+     "button_label": "Ver brinco",
+     "mobile_image": {
+      "url": "/fotos/44_1080.webp",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    {
+     "id": "home-hero-capa3",
+     "alt": "Mulher de cabelo longo rindo de olhos fechados",
+     "link": "/colecao/presentes",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/45_2400.webp",
+      "width": 2400,
+      "height": 1350
+     },
+     "title": "Ela vai sorrir assim",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Toda peça já sai em caixa de presente, sem custo a mais.",
+     "starts_at": null,
+     "button_label": "Escolher presente",
+     "mobile_image": {
+      "url": "/fotos/46_1080.webp",
+      "width": 1080,
+      "height": 1920
+     }
+    }
+   ],
+   "home-categories": [
+    {
+     "id": "home-categories-cat-aneis",
+     "alt": "Anéis",
+     "link": "/categoria/aneis",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/47_600.webp",
+      "width": 600,
+      "height": 600
+     },
+     "title": "Anéis",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-brincos",
+     "alt": "Brincos",
+     "link": "/categoria/brincos",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/48_600.webp",
+      "width": 600,
+      "height": 600
+     },
+     "title": "Brincos",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-colares",
+     "alt": "Colares",
+     "link": "/categoria/colares",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/49_600.webp",
+      "width": 600,
+      "height": 600
+     },
+     "title": "Colares",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-pulseiras",
+     "alt": "Pulseiras",
+     "link": "/categoria/pulseiras",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/50_600.webp",
+      "width": 600,
+      "height": 600
+     },
+     "title": "Pulseiras",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-presentes",
+     "alt": "Presentes",
+     "link": "/colecao/presentes",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/51_600.webp",
+      "width": 600,
+      "height": 600
+     },
+     "title": "Presentes",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ],
+   "home-offer": [
+    {
+     "id": "home-offer-oferta",
+     "alt": "Pulseira de laços cravejados em ouro rosé",
+     "link": "/produto/pulseira-infinito",
+     "slot": "home-offer",
+     "focal": null,
+     "image": {
+      "url": "/fotos/52_2000.webp",
+      "width": 2000,
+      "height": 900
+     },
+     "title": "Pulseira Infinito por R$ 289",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Era R$ 359. O desconto também vale para o Anel Sereno e o Brinco Chuva.",
+     "starts_at": null,
+     "button_label": "Ver pulseira",
+     "mobile_image": {
+      "url": "/fotos/53_1080.webp",
+      "width": 1080,
+      "height": 1600
+     }
+    }
+   ],
+   "home-gift": [
+    {
+     "id": "home-gift-presente",
+     "alt": "Brincos de pérola oval ao lado de um cravo rosa, sobre tule",
+     "link": "/produto/brinco-camafeu",
+     "slot": "home-gift",
+     "focal": null,
+     "image": {
+      "url": "/fotos/54_2000.webp",
+      "width": 2000,
+      "height": 1000
+     },
+     "title": "Um presente com pérola",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Brinco Camafeu, na caixa e pronto para entregar.",
+     "starts_at": null,
+     "button_label": "Ver brinco",
+     "mobile_image": {
+      "url": "/fotos/55_1080.webp",
+      "width": 1080,
+      "height": 1600
+     }
+    }
+   ]
+  },
+  "texts": {
+   "announcement": "",
+   "home_title": "Peças que ficam bem todo dia",
+   "home_intro": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "A Orvália faz semijoias em prata 925 com banho de ouro. São poucas peças, leves de usar e fáceis de combinar, com a gota como desenho de origem."
+       }
+      ]
+     }
+    ]
+   },
+   "care": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Troca em até 7 dias depois de receber, com devolução do valor."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Garantia de 1 ano do banho."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Vai em caixa de presente, sem custo."
+       }
+      ]
+     }
+    ]
+   },
+   "footer_about": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Semijoias em prata 925 com banho de ouro. Marca fictícia, criada para demonstração."
+       }
+      ]
+     }
+    ]
+   },
+   "contact_email": "",
+   "contact_whatsapp": "",
+   "contact_hours": "Segunda a sexta, das 9h às 18h",
+   "company_info": "",
+   "instagram": ""
+  },
+  "pages": [
+   {
+    "handle": "sobre",
+    "title": "Sobre nós",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Conte aqui a história da sua loja."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "contato",
+    "title": "Fale conosco",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Estamos à disposição para ajudar. Use os canais abaixo."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "politica-de-privacidade",
+    "title": "Política de privacidade",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Esta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018)."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Dados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para falar sobre seus dados, entre em contato pelos canais da página de contato."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "trocas-e-devolucoes",
+    "title": "Trocas e devoluções",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Compras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para solicitar troca ou devolução, entre em contato informando o número do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "termos-de-uso",
+    "title": "Termos de uso",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ao usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   }
+  ],
+  "version": 12,
+  "published_at": "2026-12-28T18:53:39.035Z",
+  "store_name": "Orvália",
+  "preview": false
+ }
+}

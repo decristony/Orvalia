@@ -1,0 +1,18 @@
+{
+  "$comment": "Marca no painel. Sem este arquivo o painel fica com o visual padrão do Medusa. Lido no build e no desenvolvimento por apps/backend/admin-brand.ts.",
+  "name": "Orvália",
+  "logo": "logo.svg",
+  "symbol": "simbolo.svg",
+  "font": { "family": "Albert Sans", "file": "AlbertSans.woff2" },
+  "language": "ptBR",
+  "texture": "seda.webp",
+  "colors": {
+    "primary": "#cf3560",
+    "primary_dark": "#a92449",
+    "background": "#fdf6f7",
+    "hover": "#fbeaed",
+    "highlight": "#f8d0d7",
+    "text": "#2a1118",
+    "muted": "#6f4b56"
+  }
+}
