@@ -30,6 +30,14 @@ export function readBrand(client: string | undefined, root = join(__dirname, "..
 
 const dataUri = (path: string, type: string) => `url("data:${type};base64,${readFileSync(path).toString("base64")}")`
 
+/** Superfícies do modo escuro, da mais funda à mais clara. */
+const dark = (base: string) =>
+  Object.entries({
+    "bg-subtle": 0, "bg-subtle-hover": 7, "bg-subtle-pressed": 11, "bg-base": 6, "bg-base-hover": 10, "bg-base-pressed": 14,
+    "bg-component": 9, "bg-component-hover": 13, "bg-component-pressed": 17, "bg-field": 10, "bg-field-hover": 14, "bg-field-component": 6, "bg-field-component-hover": 10,
+    "bg-highlight": 12, "bg-highlight-hover": 16, "button-neutral": 12, "button-neutral-hover": 17, "button-neutral-pressed": 21, "bg-disabled": 8, "border-base": 16, "border-strong": 24,
+  }).map(([k, white]) => `--${k}:color-mix(in srgb,${base},#fff ${white}%)`).join(";")
+
 export function brandCss({ brand, dir }: { brand: AdminBrand; dir: string }) {
   const c = brand.colors
   const logo = dataUri(join(dir, brand.logo), "image/svg+xml")
@@ -41,7 +49,8 @@ html body :not(code):not(pre):not(kbd){font-family:"${font.family}",Inter,system
 html:root{--buttons-inverted:0 1px 2px ${c.text}4d,0 0 0 1px ${c.primary_dark};--buttons-inverted-focus:0 0 0 1px ${c.primary_dark},0 0 0 2px #fff,0 0 0 4px ${c.primary}99;--button-inverted:${c.primary};--button-inverted-hover:${c.primary_dark};--button-inverted-pressed:${c.primary_dark};--bg-interactive:${c.primary};--fg-interactive:${c.primary};--fg-interactive-hover:${c.primary_dark};
 --borders-interactive-with-active:0 0 0 4px ${c.primary}33,0 0 0 1px ${c.primary};--borders-interactive-with-shadow:0 1px 2px ${c.text}40,0 0 0 1px ${c.primary};--borders-interactive-with-focus:0 0 0 1px ${c.primary},0 0 0 2px #fff,0 0 0 4px ${c.primary}99}
 html:root:not(.dark){--bg-subtle:${c.background};--bg-subtle-hover:${c.hover};--bg-subtle-pressed:${c.highlight};--bg-base-hover:${c.hover};--bg-base-pressed:${c.highlight};--bg-component:${c.background};--bg-component-hover:${c.hover};--bg-component-pressed:${c.highlight};--bg-field:${c.background};--bg-field-hover:${c.hover};--bg-highlight:${c.hover};--bg-highlight-hover:${c.highlight};--fg-base:${c.text};--fg-subtle:${c.muted};--fg-muted:${c.muted}}
-html.dark:root{--fg-interactive:${c.highlight};--fg-interactive-hover:#fff}
+/* Escuro: tons da cor de texto da marca no lugar do cinza do Medusa */
+html.dark:root{--fg-interactive:${c.highlight};--fg-interactive-hover:#fff;${dark(c.text)};--borders-base:0 0 0 1px #ffffff4d;--fg-base:#fff;--fg-subtle:${c.highlight};--fg-muted:color-mix(in srgb,${c.highlight} 72%,${c.text})}
 /* Marca d'água: fica no fundo da área de conteúdo; os cartões e tabelas são opacos e passam por cima */
 main{position:relative;isolation:isolate}
 main::before{content:"";position:sticky;top:0;z-index:-1;flex:none;width:100%;height:calc(100vh - 60px);margin-bottom:calc(60px - 100vh);background:${logo} center 58%/min(74%,860px) auto no-repeat;opacity:.045;pointer-events:none}
@@ -55,7 +64,7 @@ html.dark aside::after{filter:invert(1)}
 .min-h-dvh.w-dvw::before{content:"";position:absolute;inset:0;z-index:-1;background:${logo} center/115% auto no-repeat;opacity:.045}
 .min-h-dvh.w-dvw div:has(>div>svg[viewBox="0 0 400 400"]){width:180px;height:48px;background:${logo} center/contain no-repeat;box-shadow:none}
 .min-h-dvh.w-dvw div:has(>div>svg[viewBox="0 0 400 400"])::after,.min-h-dvh.w-dvw div:has(>svg[viewBox="0 0 400 400"]){display:none!important}
-html.dark .min-h-dvh.w-dvw div:has(>div>svg[viewBox="0 0 400 400"]){filter:brightness(4)}
+html.dark .min-h-dvh.w-dvw div:has(>div>svg[viewBox="0 0 400 400"]){filter:brightness(0) invert(1)}
 ${texture ? `
 /* Textura, degradê e vidro */
 html:root:not(.dark) main{background:radial-gradient(60vw 50vh at 100% 0,${c.highlight},transparent 70%),radial-gradient(50vw 60vh at 0 100%,${c.highlight}b3,transparent 70%),${c.background}}
@@ -70,7 +79,7 @@ html.dark .min-h-dvh.w-dvw>div{background:linear-gradient(150deg,#2a1118e0,#2a11
 `
 }
 
-/** Plugin do Vite do painel. Vale em desenvolvimento e no build. */
+/** Plugin do Vite do painel. Abre no claro (o visual da marca), sem seguir o sistema; o escuro continua no menu do usuário. Vale em desenvolvimento e no build. */
 export function adminBrand(client = process.env.STORE_CLIENT) {
   const found = readBrand(client)
   if (!found) return []
@@ -78,6 +87,7 @@ export function adminBrand(client = process.env.STORE_CLIENT) {
   const json = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c")
   const script = `window.__ADMIN_BRAND__=${json({ name: brand.name })};
 ${brand.language ? `try{if(!/(^|; )lng=/.test(document.cookie)&&!localStorage.getItem("lng"))localStorage.setItem("lng",${json(brand.language)})}catch{}` : ""}
+try{if(!localStorage.getItem("medusa_admin_theme"))localStorage.setItem("medusa_admin_theme","light")}catch{}
 new MutationObserver(function(){var t=document.title,n=t.replace(/Medusa$/,${json(brand.name)});if(t!==n)document.title=n}).observe(document.head,{childList:true,subtree:true,characterData:true})`
   return [
     {
