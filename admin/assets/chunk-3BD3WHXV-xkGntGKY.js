@@ -1,1 +1,0 @@
-import{Tc as e}from"./index-01XEwla3.js";e(`sales_channel_status`,(e,t,n)=>({color:e?`grey`:`green`,label:n(e?`general.disabled`:`general.enabled`)}));
