@@ -1,0 +1,1 @@
+import{Xd as e}from"./index-01XEwla3.js";var t=e(),n=({children:e})=>(0,t.jsx)(`span`,{className:`sr-only`,children:e});export{n as t};

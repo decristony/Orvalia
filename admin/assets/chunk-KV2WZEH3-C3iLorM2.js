@@ -1,0 +1,1 @@
+import{Qn as e}from"./index-01XEwla3.js";var t=e(`product`,`*categories,*shipping_profile,-variants`);export{t};

@@ -1,7 +1,7 @@
 :HL["/Orvalia/_next/static/chunks/27pldtkraf9b6.css","style"]
-:HL["/Orvalia/_next/static/chunks/12u-bll4u4j5g.css","style"]
+:HL["/Orvalia/_next/static/chunks/3xiir6br-r6rg.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"handle","t":"d","k":"anel-orvalho","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262208,"c":"$Q2"}]]
-0:{"b":"AaF-Bc-PsitlHoBc5FEw3","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"iaZ_m56K3vv66LwAoaOAg","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

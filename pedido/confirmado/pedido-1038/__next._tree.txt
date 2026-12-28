@@ -1,0 +1,8 @@
+:HL["/Orvalia/_next/static/chunks/27pldtkraf9b6.css","style"]
+:HL["/Orvalia/_next/static/chunks/3xiir6br-r6rg.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"pedido-1038","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"confirmado","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"pedido","h":262208,"c":"$Q2"}]]
+0:{"b":"iaZ_m56K3vv66LwAoaOAg","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

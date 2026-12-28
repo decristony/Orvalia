@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002F[pagina]","\u002Fcategoria\u002F[handle]","\u002Fcolecao\u002F[handle]","\u002Fproduto\u002F[handle]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
